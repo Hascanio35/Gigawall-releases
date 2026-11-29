@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.08 - 29/11/2026
+- Aggiornamento: corretto l'installatore della 1.14.07, che non si installava e tornava alla versione precedente
+
 ## 1.14.07 - 29/11/2026
 - Sorveglianza degli accessi: avviso per tentativi falliti al pannello, in SSH e al portale ospiti, e per accessi riusciti da utenti o indirizzi nuovi
 
