@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.07 - 29/11/2026
+- Sorveglianza degli accessi: avviso per tentativi falliti al pannello, in SSH e al portale ospiti, e per accessi riusciti da utenti o indirizzi nuovi
+
 ## 1.14.06 - 27/11/2026
 - VPN IPsec: una sola sessione per sede, il tunnel non si ricostruisce più ogni tre minuti con i peer che ne tengono una sola (Zyxel)
 
