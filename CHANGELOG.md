@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.09 - 29/11/2026
+- Sorveglianza degli accessi: ora legge davvero i registri (nella 1.14.08 restava ferma senza avvisare)
+
 ## 1.14.08 - 29/11/2026
 - Aggiornamento: corretto l'installatore della 1.14.07, che non si installava e tornava alla versione precedente
 
