@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.10 - 09/12/2026
+- Wifi: nelle reti a due bande la casella «Preferisci i 5 GHz» fa portare dagli access point Cambium sui 5 GHz i dispositivi che li supportano
+
 ## 1.14.09 - 29/11/2026
 - Sorveglianza degli accessi: ora legge davvero i registri (nella 1.14.08 restava ferma senza avvisare)
 
