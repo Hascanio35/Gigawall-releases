@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.15 - 10/12/2026
+- Filtro DNS: Applica funziona anche la prima volta con i profili delle policy
+
 ## 1.14.14 - 10/12/2026
 - Filtro DNS: Applica non dava più errore con i profili delle policy
 
