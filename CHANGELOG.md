@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.13 - 10/12/2026
+- Filtro DNS: i social bloccati per un gruppo non bloccano più WhatsApp a tutti gli altri
+
 ## 1.14.12 - 10/12/2026
 - Protezione: niente più blocchi di centralini VoIP e server buoni presi per scansioni
 
