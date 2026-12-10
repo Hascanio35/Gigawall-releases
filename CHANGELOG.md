@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.12 - 10/12/2026
+- Protezione: niente più blocchi di centralini VoIP e server buoni presi per scansioni
+
 ## 1.14.11 - 09/12/2026
 - Wifi Cambium: roaming veloce (802.11r/k/v) per rete e sgancio dei client deboli
 

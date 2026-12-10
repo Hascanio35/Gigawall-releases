@@ -3,7 +3,7 @@
 Pacchetti di aggiornamento di GigaWALL, scaricati automaticamente dai router.
 I pacchetti sono cifrati e `latest.json` è firmato: i router installano solo rilasci autentici.
 
-Ultima versione: **1.14.11** (2026-12-09)
+Ultima versione: **1.14.12** (2026-12-10)
 
 Installazione su un Ubuntu Server appena installato:
 
