@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.17 - 15/12/2026
+- Oggetti indirizzo per dominio: passano anche i siti dietro CNAME, come Windows Update
+
 ## 1.14.16 - 15/12/2026
 - Oggetti indirizzo per dominio: policy verso siti come Windows Update anche se cambiano IP
 
