@@ -3,6 +3,9 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.16 - 15/12/2026
+- Oggetti indirizzo per dominio: policy verso siti come Windows Update anche se cambiano IP
+
 ## 1.14.15 - 10/12/2026
 - Filtro DNS: Applica funziona anche la prima volta con i profili delle policy
 
