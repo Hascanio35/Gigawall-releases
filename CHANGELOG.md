@@ -3,6 +3,10 @@
 Le novità di ogni versione, dalla più recente. I router le mostrano in
 Manutenzione > Aggiornamenti > Note di rilascio.
 
+## 1.14.18 - 17/12/2026
+- Geo-IP: servizi sempre ammessi da qualunque paese, per esempio la VPN di chi viaggia
+- Modello GW-MiniPC per i mini PC generici, GW-100 resta per i Sophos XG
+
 ## 1.14.17 - 15/12/2026
 - Oggetti indirizzo per dominio: passano anche i siti dietro CNAME, come Windows Update
 
